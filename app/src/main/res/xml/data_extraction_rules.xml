@@ -1,0 +1,1 @@
+<data-extraction-rules><cloud-backup><exclude domain="sharedpref" path="sesion_segura_prefs.xml" /><exclude domain="sharedpref" path="operador_inventario.xml" /></cloud-backup><device-transfer><exclude domain="sharedpref" path="sesion_segura_prefs.xml" /><exclude domain="sharedpref" path="operador_inventario.xml" /></device-transfer></data-extraction-rules>
