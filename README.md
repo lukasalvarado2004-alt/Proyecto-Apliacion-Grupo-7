@@ -43,7 +43,7 @@ La aplicación usa **Kotlin, Jetpack Compose, Material Design 3 y MVVM**. Los da
 |---|---|---|
 | Administrador | Backend | Administra usuarios y categorías, accede a inventario y ventas y habilita al operador local. |
 | Vendedor | Backend | Registra ventas y consulta la información comercial habilitada para su rol. |
-| Inventario | Dispositivo | Gestiona productos, fotografías, stock y movimientos mediante la cuenta `inventario.local`. |
+| Inventario | Backend | Gestiona productos, fotografías, stock y movimientos mediante la cuenta `inventario.local`. |
 | Cliente | Backend | Consulta el catálogo y edita los datos de su perfil. |
 | Invitado | Acceso público | Consulta el catálogo sin iniciar sesión. |
 
