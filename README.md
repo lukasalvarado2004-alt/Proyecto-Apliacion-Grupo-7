@@ -8,11 +8,11 @@ La aplicación usa **Kotlin, Jetpack Compose, Material Design 3 y MVVM**. Los da
 
 ## Integrantes
 
-| Nombre 
-|---|
-| Lukas Tirapegui | 
-| Nicolás Vega | 
-| Franco Villarroel | 
+| Nombre | Correos |
+|---|---|
+| Lukas Tirapegui | lu.tirapegui@duocuc.cl | 
+| Nicolás Vega | nicola.vegac@duocuc.cl | 
+| Franco Villarroel | fra.villarroelg@duocuc.cl | 
 
 ## Enlaces del proyecto
 
@@ -20,6 +20,7 @@ La aplicación usa **Kotlin, Jetpack Compose, Material Design 3 y MVVM**. Los da
 |---|---|
 | Repositorio del backend | https://github.com/lukasalvarado2004-alt/Backend-Proyecto-Grupo-N-8 |
 | Planificación en Trello | https://trello.com/b/vl9OK3NU/gestion-y-trazabilidad-de-inventario-para-kaiju |
+| Swagger de api-usuario | 52.201.137.48:8081/swagger-ui/index.html |
 
 
 ## Funcionalidades
