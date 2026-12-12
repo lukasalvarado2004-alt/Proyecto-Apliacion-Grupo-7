@@ -8,19 +8,19 @@ La aplicación usa **Kotlin, Jetpack Compose, Material Design 3 y MVVM**. Los da
 
 ## Integrantes
 
-| Nombre | Usuario de GitHub | Aporte principal |
-|---|---|---|
-| Lukas Tirapegui | [Completar usuario] | [Indicar aporte real] |
-| [Nombre del integrante] | [Completar usuario] | [Indicar aporte real] |
+| Nombre 
+|---|
+| Lukas Tirapegui | 
+| Nicolás Vega | 
+| Franco Villarroel | 
 
 ## Enlaces del proyecto
 
 | Recurso | Ubicación |
 |---|---|
-| Repositorio del backend | [Agregar enlace al repositorio del equipo] |
-| Planificación en Trello | [Agregar enlace al tablero] |
-| APK firmado | [Agregar enlace a la versión publicada en GitHub Releases] |
-| Informe de cobertura | [Agregar enlace al informe generado] |
+| Repositorio del backend | https://github.com/lukasalvarado2004-alt/Backend-Proyecto-Grupo-N-8 |
+| Planificación en Trello | https://trello.com/b/vl9OK3NU/gestion-y-trazabilidad-de-inventario-para-kaiju |
+
 
 ## Funcionalidades
 
@@ -249,9 +249,4 @@ Con las variables configuradas, este comando ejecuta la verificación de cobertu
 
 **Ruta esperada del APK:** `app/build/outputs/apk/release/app-release.apk`. La clave de firma y sus contraseñas se conservan en un lugar privado del equipo. La publicación del APK queda pendiente hasta verificar la compilación firmada.
 
-## Evidencia de colaboración
 
-| Integrante | Tarea realizada | Tarjeta de Trello | Commit o pull request |
-|---|---|---|---|
-| Lukas Tirapegui | [Completar tarea] | [Agregar enlace] | [Agregar enlace] |
-| [Nombre del integrante] | [Completar tarea] | [Agregar enlace] | [Agregar enlace] |
